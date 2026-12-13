@@ -55,3 +55,13 @@ Please do not copy or reuse this work for academic submissions.
 
 Paramdeep Nijjer  
 Master’s Student – Machine Learning
+
+
+## Notebook index
+
+- [Homework_01.ipynb](Homework_01.ipynb)
+- [Homework_02.ipynb](Homework_02.ipynb)
+- [Homework_03.ipynb](Homework_03.ipynb)
+- [Homework_04.ipynb](Homework_04.ipynb)
+
+Academic coursework; original notebooks and supporting datasets are preserved. Runtime dependencies may vary by exercise.
